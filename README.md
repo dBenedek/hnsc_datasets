@@ -181,7 +181,7 @@
 
 ### Spatial Transcriptomics Data Atlas
 
-- [Web page]([https://spatial.kilianmaire.com/#s=raw%7Cprocessed&ti=head_neck](https://spatial.kilianmaire.com/#s=raw%7Cprocessed&ti=head_neck%7Coral_cavity%7Cesophagus&sp=human&c=cancer))
+- [Web page](https://spatial.kilianmaire.com/#s=raw%7Cprocessed&ti=head_neck%7Coral_cavity%7Cesophagus&sp=human&c=cancer)
 - Many available raw or preprocessed spatial RNAseq cohorts collected
 
 ### Jenkins et al. cohort
