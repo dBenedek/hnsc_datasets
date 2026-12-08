@@ -184,6 +184,12 @@
 - [Web page](https://spatial.kilianmaire.com/#s=raw%7Cprocessed&ti=head_neck%7Coral_cavity%7Cesophagus&sp=human&c=cancer)
 - Many available raw or preprocessed spatial RNAseq cohorts collected
 
+#### Simkin et al. cohort
+
+- [GSE268014](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268014)
+- 26 HNSCC cases (18 HPV-neg. and 8 HPV-pos.) sequenced by 10x Visium HD
+- 11 cases also have scRNAseq data
+
 ### Jenkins et al. cohort
 
 - [Data location](https://zenodo.org/records/14284038)
